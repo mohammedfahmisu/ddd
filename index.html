@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Micro POS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="lang-select">
+    <select id="lang" onchange="changeLang(this.value)">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+      <option value="fr">Français</option>
+    </select>
+  </div>
+
+  <div class="login-container" id="login-container">
+    <h2 id="login-title">تسجيل الدخول</h2>
+    <input type="text" id="username" placeholder="اسم المستخدم">
+    <input type="password" id="password" placeholder="كلمة المرور">
+    <button onclick="login()" id="login-btn">دخول</button>
+    <p><a href="#" onclick="showRegister()">مستخدم جديد</a></p>
+  </div>
+
+  <div class="register-container" id="register-container" style="display:none;">
+    <h2 id="register-title">تسجيل مستخدم</h2>
+    <input type="text" id="new-username" placeholder="اسم المستخدم الجديد">
+    <input type="password" id="new-password" placeholder="كلمة المرور الجديدة">
+    <button onclick="registerUser()" id="register-btn">تسجيل</button>
+    <p><a href="#" onclick="showLogin()">رجوع لتسجيل الدخول</a></p>
+  </div>
+
+  <div class="app-container" id="app-container" style="display:none;">
+    <h1 id="app-title">نظام نقاط البيع</h1>
+    <div class="grid">
+      <a href="pages/suppliers.html" class="icon" id="menu-suppliers">👥<br>الموردين</a>
+      <a href="pages/customers.html" class="icon" id="menu-customers">🧑‍💼<br>العملاء</a>
+      <a href="pages/sales.html" class="icon" id="menu-sales">💰<br>المبيعات</a>
+      <a href="pages/purchases.html" class="icon" id="menu-purchases">🛒<br>المشتريات</a>
+      <a href="pages/payments.html" class="icon" id="menu-payments">💳<br>الدفعات</a>
+      <a href="pages/inventory.html" class="icon" id="menu-inventory">📦<br>المخازن</a>
+      <a href="pages/reports.html" class="icon" id="menu-reports">📊<br>التقارير</a>
+    </div>
+  </div>
+</body>
+</html>
